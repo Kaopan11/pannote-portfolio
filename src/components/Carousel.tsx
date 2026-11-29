@@ -70,7 +70,7 @@ export function Carousel({ eyebrow, title, subtitle, children }: Props) {
         </div>
       </SectionHeader>
       {/* Hide the native scrollbar. The arrows move this row. */}
-      <div className="mt-8 overflow-hidden" ref={emblaRef}>
+      <div className="mt-8 min-w-0 overflow-hidden" ref={emblaRef}>
         <div className="flex gap-6">{children}</div>
       </div>
       {/* Jump to a card when its dot is pressed. */}

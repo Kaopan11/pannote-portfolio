@@ -26,7 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
       className={`${ibmPlexSansThai.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col font-sans">
+      <body className="flex min-h-full flex-col overflow-x-hidden font-sans">
         {/* attribute="class" matches the .dark block in globals.css. */}
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <Navbar />
