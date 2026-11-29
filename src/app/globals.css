@@ -72,7 +72,8 @@ body {
   font-family: var(--font-sans), sans-serif;
 }
 
-/* Dark blue button on the contact block. */
+/* Dark blue button on the contact block. Keep the class even if the scan misses it. */
+@source inline("contact-button");
 @utility contact-button {
   background: var(--contact-button);
   color: var(--on-primary);
