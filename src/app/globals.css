@@ -50,8 +50,6 @@
   --color-border: var(--border);
   --color-on-primary: var(--on-primary);
   --color-footer: var(--footer);
-  --color-soon: var(--soon);
-  --color-on-soon: var(--on-soon);
   --font-sans: var(--font-ibm-plex-sans-thai);
   --animate-coin-flip: coin-flip 2.4s linear infinite;
 
@@ -72,8 +70,8 @@ body {
   font-family: var(--font-sans), sans-serif;
 }
 
-/* Gold badge. The utility classes for these tokens were not emitted. */
-.badge-soon {
+/* Gold badge. Tailwind did not emit utilities for these tokens. */
+@utility badge-soon {
   background: var(--soon);
   color: var(--on-soon);
 }
