@@ -3,12 +3,17 @@ export type Project = {
   name: string;
   url: string;
   githubUrls: string[];
+  description: string;
+  tags: string[];
+  coverImage: string;
 };
 
-// A note or article link.
+// A note or article link. source is the site name shown on the card.
 export type NoteLink = {
   name: string;
+  source: string;
   url: string;
+  description: string;
 };
 
 // A product is either waiting or ready to buy.
