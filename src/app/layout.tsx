@@ -14,7 +14,7 @@ const ibmPlexSansThai = IBM_Plex_Sans_Thai({
 });
 
 const url = siteUrl();
-const title = "PanNote | Peerawat Kaewchay";
+const title = "PanNote";
 const description =
   "พอร์ตโฟลิโอของ Peerawat Kaewchay รวมผลงาน โน้ต โปรดักต์ และช่องทางติดต่อของ PanNote";
 
