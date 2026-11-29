@@ -55,3 +55,23 @@ body {
   color: var(--text);
   font-family: var(--font-sans), sans-serif;
 }
+
+/* Turn the hero logo like a coin. */
+@keyframes coin-flip {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+}
+
+.coin-flip {
+  animation: coin-flip 2.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coin-flip {
+    animation: none !important;
+  }
+}
