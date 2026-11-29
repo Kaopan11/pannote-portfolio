@@ -48,6 +48,8 @@ export function ProjectCard({ project }: Props) {
             <a
               key={url}
               href={url}
+              target="_blank"
+              rel="noreferrer"
               className="inline-flex items-center gap-1 rounded-lg border border-border px-3 py-1.5 text-xs font-medium text-text focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
             >
               {repoSide(url)}
@@ -55,6 +57,8 @@ export function ProjectCard({ project }: Props) {
           ))}
           <a
             href={project.url}
+            target="_blank"
+            rel="noreferrer"
             className="inline-flex items-center rounded-lg bg-primary px-3 py-1.5 text-xs font-medium text-on-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           >
             เปิดดู

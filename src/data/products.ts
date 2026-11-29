@@ -4,8 +4,8 @@ import type { Product } from "@/types";
 export const products: Product[] = [
   {
     name: "PanNote Coding Notes",
-    // TODO: add the product description.
-    description: "",
+    platform: "Notion",
+    description: "สรุปโน้ตเขียนโค้ดของ PanNote ที่อ่านต่อได้",
     // TODO: add the price.
     price: "",
     status: "coming-soon",
@@ -14,8 +14,8 @@ export const products: Product[] = [
   },
   {
     name: "Sheets Templates",
-    // TODO: add the product description.
-    description: "",
+    platform: "Google Sheets",
+    description: "เทมเพลต Google Sheets สำหรับจัดงานและตัวเลข",
     // TODO: add the price.
     price: "",
     status: "coming-soon",
@@ -24,8 +24,8 @@ export const products: Product[] = [
   },
   {
     name: "Learning Planner",
-    // TODO: add the product description.
-    description: "",
+    platform: "Notion",
+    description: "แพลนเนอร์สำหรับวางแผนการเรียนรู้",
     // TODO: add the price.
     price: "",
     status: "coming-soon",

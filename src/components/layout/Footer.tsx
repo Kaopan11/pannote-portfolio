@@ -23,7 +23,7 @@ export function Footer() {
               key={link.label}
               href={link.href}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noreferrer"
               className="text-sm text-on-primary hover:text-sky focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky"
             >
               {link.label}

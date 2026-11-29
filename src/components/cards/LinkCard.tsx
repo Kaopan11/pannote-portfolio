@@ -17,6 +17,8 @@ export function LinkCard({ note }: Props) {
       {/* Open the full note. */}
       <a
         href={note.url}
+        target="_blank"
+        rel="noreferrer"
         className="mt-auto inline-flex items-center gap-1 text-sm font-medium text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
       >
         อ่านต่อ
