@@ -23,8 +23,16 @@ export function Button({ children, variant = "primary", href, disabled }: Props)
   const className = buttonClass(variant, disabled);
 
   if (href) {
+    // Outside sites open in a new tab. Page anchors stay here.
+    const outside = href.startsWith("http");
     return (
-      <a href={href} className={className} aria-disabled={disabled}>
+      <a
+        href={href}
+        className={className}
+        aria-disabled={disabled}
+        target={outside ? "_blank" : undefined}
+        rel={outside ? "noreferrer" : undefined}
+      >
         {children}
       </a>
     );
