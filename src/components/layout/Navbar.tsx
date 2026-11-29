@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 
@@ -15,13 +16,13 @@ export function Navbar() {
     <header className="sticky top-0 z-10 border-b border-border bg-page">
       <Container className="flex flex-wrap items-center justify-between gap-4 py-4">
         <a href="#top" className="flex items-center gap-2 text-lg font-semibold text-primary">
-          {/* A plain image keeps the server and browser markup the same. */}
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          {/* unoptimized keeps the same image address on the server and in the browser. */}
+          <Image
             src="/pan-note-logo.jpg"
             alt="โลโก้ PanNote"
             width={32}
             height={32}
+            unoptimized
             className="size-8 rounded-full"
           />
           PanNote
