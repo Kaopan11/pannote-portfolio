@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Use the class on html, so the theme button controls dark styles. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* Light colors. next-themes adds class "dark" on <html> to switch. */
 :root {
   --page: #ffffff;
