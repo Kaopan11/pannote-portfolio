@@ -11,7 +11,7 @@ export const notes: NoteLink[] = [
   {
     name: "งานที่ดีควรเป็นแบบไหน ?",
     source: "WordPress",
-    url: "https://peerawatkaopan.wordpress.com/2024/11/24/งานที่ดีควรเป็นแบบไหน/",
+    url: "https://peerawatkaopan.wordpress.com/2024/11/24/งานทดควรเปนแบบไหน/",
     description: "สรุปคลาส Web for Impact เรื่องการสร้างงานของตัวเองและการทำเว็บแชร์ความรู้",
   },
   {
