@@ -18,7 +18,7 @@ export function Navbar() {
         <a href="#top" className="flex items-center gap-2 text-lg font-semibold text-primary">
           {/* unoptimized keeps the same image address on the server and in the browser. */}
           <Image
-            src="/pan-note-logo.jpg"
+            src="/images/logo/pan-note-logo.jpg"
             alt="โลโก้ PanNote"
             width={32}
             height={32}

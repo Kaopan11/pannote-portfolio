@@ -21,9 +21,9 @@ export function Hero() {
         </div>
         {/* Flip the logo like a coin. It stays still when motion is reduced. */}
         <div className="shrink-0 perspective-[900px]">
-          <div className="coin-flip">
+          <div className="animate-coin-flip motion-reduce:animate-none">
             <Image
-              src="/pan-note-logo.jpg"
+              src="/images/logo/pan-note-logo.jpg"
               alt="โลโก้ PanNote"
               width={192}
               height={192}
