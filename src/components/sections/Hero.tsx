@@ -27,6 +27,7 @@ export function Hero() {
               alt="โลโก้ PanNote"
               width={192}
               height={192}
+              priority
               unoptimized
               className="size-48 rounded-full"
             />
