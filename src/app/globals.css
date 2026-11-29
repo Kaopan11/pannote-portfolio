@@ -16,6 +16,7 @@
   --border: #e2e8f0;
   --on-primary: #ffffff;
   --footer: #0f172a;
+  --contact-button: #1e40af;
   --soon: #fef3c7;
   --on-soon: #b8860b;
 }
@@ -33,6 +34,7 @@
   --border: #1e293b;
   --on-primary: #ffffff;
   --footer: #070d19;
+  --contact-button: #1e3a8a;
   --soon: #3f2e0a;
   --on-soon: #f5c451;
 }
@@ -68,6 +70,12 @@ body {
   background: var(--page);
   color: var(--text);
   font-family: var(--font-sans), sans-serif;
+}
+
+/* Dark blue button on the contact block. */
+@utility contact-button {
+  background: var(--contact-button);
+  color: var(--on-primary);
 }
 
 /* Gold badge. Tailwind did not emit utilities for these tokens. */
