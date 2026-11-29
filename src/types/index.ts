@@ -22,6 +22,7 @@ export type ProductStatus = "coming-soon" | "available";
 // A digital product. price and buyUrl stay empty until they are known.
 export type Product = {
   name: string;
+  platform: string;
   description: string;
   price: string;
   status: ProductStatus;
