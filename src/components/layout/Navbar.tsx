@@ -3,11 +3,11 @@ import { Container } from "@/components/ui/Container";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 
 const links = [
-  { href: "#projects", label: "ผลงาน" },
-  { href: "#notes", label: "โน้ต" },
-  { href: "#products", label: "ของดี" },
-  { href: "#content", label: "คอนเทนต์" },
-  { href: "#contact", label: "ติดต่อ" },
+  { href: "#projects", label: "Projects" },
+  { href: "#notes", label: "Notes" },
+  { href: "#products", label: "Products" },
+  { href: "#content", label: "Content" },
+  { href: "#contact", label: "Contact" },
 ];
 
 // Show the site name, section links, and the theme button.
@@ -28,7 +28,7 @@ export function Navbar() {
           PanNote
         </a>
         <div className="flex flex-wrap items-center gap-4">
-          <nav aria-label="ส่วนของหน้า" className="flex flex-wrap gap-4">
+          <nav aria-label="On this page" className="flex flex-wrap gap-4">
             {links.map((link) => (
               <a
                 key={link.href}
